@@ -1,0 +1,10 @@
+# node_modules
+# .env
+# uploads
+# __pycache__
+
+node_modules
+.env
+venv
+ai-engine/venv
+backend/uploads
